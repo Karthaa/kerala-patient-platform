@@ -1,0 +1,1 @@
+id,date,type(hospital/patient/facilitator),organisation_or_country,role,channel,consent_to_notes(yes/no),intl_patients_per_year,top_countries,top_specialities,share_via_facilitators,works_with_new_facilitator(yes/no/conditional),conditions,fee_model_mentioned,unmet_needs,willing_to_pay(patient),price_reaction,referrals_given,follow_up,notes
