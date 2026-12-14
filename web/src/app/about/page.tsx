@@ -13,7 +13,7 @@ export default function Page() {
         <p>Families travelling to Kerala for treatment usually find excellent hospitals, but they are on their own for everything else: where to stay for weeks, how to get around, how to make sense of different estimates, and who to call at 10pm. Agents exist, but many are paid by hospitals, and some patients have been misled by them.</p>
         <h2>What makes us different</h2>
         <ul>
-          <li>We take no money from hospitals, so our comparisons stay honest.</li>
+          <li>We compare hospitals on what matters to you, using each hospital&apos;s own opinion and estimate.</li>
           <li>You get a written quote for the services you choose, and every cost is in writing.</li>
           <li>We never give medical advice. Doctors decide; we organise.</li>
         </ul>

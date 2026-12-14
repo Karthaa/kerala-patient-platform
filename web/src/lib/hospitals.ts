@@ -17,6 +17,8 @@ export interface Hospital {
   internationalServices: string[];
   servicesSource?: string;
   facts: HospitalFact[];
+  /** Specialities the hospital lists on its own website (where checked). */
+  specialties?: string[];
   /** We have no partnerships. Every listing is independent public research. */
   relationship: "publicly-listed";
   lastChecked: string;
@@ -169,6 +171,91 @@ export const hospitals: Hospital[] = [
     ],
     relationship: "publicly-listed",
     lastChecked: "2026-12-13",
+  },
+  {
+    slug: "aster-mims-calicut",
+    name: "Aster MIMS Calicut",
+    district: "Kozhikode",
+    area: "Govindapuram, Kozhikode",
+    website: "https://asterhospitals.in/hospitals/aster-mims-calicut",
+    internationalDesk: true,
+    internationalServices: [
+      "Airport pickup and drop",
+      "Local SIM card on arrival",
+      "Visa assistance letter and FRRO registration help",
+      "Language interpreters",
+      "Foreign exchange at the hospital",
+      "Complimentary room stay and meals for one attendant (outside ICU)",
+      "Hotel, guest house and service apartment tie-ups nearby",
+    ],
+    servicesSource: "https://asterhospitals.in/hospitals/aster-mims-calicut/international-patients",
+    facts: [
+      { label: "Accreditation", value: "States NABH and NABL accreditation", status: "self-reported", source: "https://asterhospitals.in/hospitals/aster-mims-calicut/international-patients" },
+    ],
+    relationship: "publicly-listed",
+    lastChecked: "2026-12-14",
+  },
+  {
+    slug: "sp-fort-hospital",
+    name: "SP Fort Hospital",
+    district: "Thiruvananthapuram",
+    area: "Fort, Thiruvananthapuram",
+    website: "https://www.spfort.com",
+    internationalDesk: true,
+    internationalServices: [
+      "Medical opinion and estimate from shared reports, and teleconsultation",
+      "Visa invitation letter and travel document guidance",
+      "Complimentary pickup from Trivandrum International Airport",
+      "Interpreter support at registration and consultations",
+      "Personalised dietary options",
+      "Online follow-up consultations after returning home",
+      "International insurance and cashless claim help",
+    ],
+    servicesSource: "https://www.spfort.com/international-patient-care",
+    facts: [
+      { label: "Accreditation", value: "Shows accreditation logos; bodies not named in the page text", status: "unverified", source: "https://www.spfort.com/international-patient-care" },
+    ],
+    relationship: "publicly-listed",
+    lastChecked: "2026-12-14",
+  },
+  {
+    slug: "prs-hospital",
+    name: "PRS Hospital",
+    district: "Thiruvananthapuram",
+    area: "Killipalam, Thiruvananthapuram",
+    website: "https://www.prshospital.com",
+    internationalDesk: true,
+    internationalServices: [
+      "International patients desk (phone, email, WhatsApp)",
+      "Free teleconsultation before travel",
+      "Medical social worker and dedicated care coordinator",
+      "Translation services",
+      "Pre- and post-treatment stay option in Kovalam",
+    ],
+    servicesSource: "https://www.prshospital.com/international_patients.php",
+    specialties: ["Oncology", "Heart valve surgery (incl. TAVI)", "IVF and fertility", "GI surgery", "Kidney transplant", "Sports medicine"],
+    facts: [
+      { label: "Accreditation", value: "States NABH accreditation since 2012", status: "self-reported", source: "https://www.prshospital.com/international_patients.php" },
+      { label: "Distance from airport", value: "About 10 minutes from Trivandrum International Airport (hospital's own statement)", status: "self-reported", source: "https://www.prshospital.com/international_patients.php" },
+    ],
+    relationship: "publicly-listed",
+    lastChecked: "2026-12-14",
+  },
+  {
+    slug: "lisie-hospital",
+    name: "Lisie Hospital",
+    district: "Ernakulam",
+    area: "Kaloor, Kochi",
+    website: "https://lisiehospital.org",
+    internationalDesk: null,
+    internationalServices: [],
+    specialties: ["Heart institute and cardiac surgery", "Cancer centre", "Gastroenterology and liver transplant", "Neurology and neurosurgery", "Nephrology and urology", "Orthopaedics"],
+    facts: [
+      { label: "Accreditation", value: "Shows an NABH logo on its website; details not yet checked", status: "unverified", source: "https://lisiehospital.org/" },
+      { label: "International desk", value: "No international patient services found on the website", status: "unverified", source: "https://lisiehospital.org/" },
+    ],
+    relationship: "publicly-listed",
+    lastChecked: "2026-12-14",
   },
 ];
 

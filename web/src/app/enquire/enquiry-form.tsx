@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useActionState } from "react";
+import { useSearchParams } from "next/navigation";
 import { BUDGETS, CONTACT_METHODS, LANGUAGES, MEETING_MODES, PLAN_STAGES, SERVICES, SPECIALTIES } from "@/lib/enquiry";
 import { submitEnquiry, type EnquiryFormState } from "./actions";
 
@@ -20,6 +21,7 @@ function Field({ name, label, hint, errors, children }: { name: string; label: s
 
 export function EnquiryForm() {
   const [state, action, pending] = useActionState<EnquiryFormState, FormData>(submitEnquiry, { status: "idle" });
+  const params = useSearchParams();
 
   if (state.status === "success") {
     return (
@@ -38,7 +40,15 @@ export function EnquiryForm() {
   }
 
   const err = state.status === "error" ? state.fieldErrors : {};
-  const val = state.status === "error" ? state.values : {};
+  // Pre-fill from the journey planner (/plan) on first load; after a failed submit, keep what was typed.
+  const val: Record<string, string> =
+    state.status === "error"
+      ? state.values
+      : {
+          ...(SPECIALTIES.includes(params.get("specialty") as never) ? { specialty: params.get("specialty")! } : {}),
+          ...(params.get("country") ? { country: params.get("country")!.slice(0, 60) } : {}),
+          ...(params.get("services") ? { services: params.get("services")!.split("|").filter((x) => SERVICES.includes(x as never)).join("|") } : {}),
+        };
   const a = (n: string) => ({ "aria-invalid": err[n] ? true : undefined, "aria-describedby": err[n] ? `${n}-error` : undefined });
 
   // Remount after each failed attempt so dropdowns show the submitted values (React resets forms after an action).

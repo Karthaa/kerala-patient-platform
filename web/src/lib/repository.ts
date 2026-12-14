@@ -121,11 +121,21 @@ declare global {
   var __careshoreSeed: Promise<void> | undefined;
 }
 
+/** True when the Supabase database is configured (server-side env vars only). */
+export function databaseConfigured(): boolean {
+  return Boolean(process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY);
+}
+
 /**
- * Dev/demo store only. Refuses to run in production unless explicitly enabled,
- * so real patient data can never silently land in memory.
+ * Uses Supabase when SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are set.
+ * Otherwise falls back to the in-memory demo store, which refuses to run in
+ * production unless explicitly enabled, so real data never silently lands in memory.
  */
 export async function getRepository(): Promise<EnquiryRepository> {
+  if (databaseConfigured()) {
+    const { SupabaseEnquiryRepository } = await import("./supabase-repository");
+    return new SupabaseEnquiryRepository(process.env.SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!);
+  }
   if (process.env.NODE_ENV === "production" && process.env.CARESHORE_ALLOW_MEMORY_STORE !== "1") {
     throw new Error("Memory store disabled in production. Configure the database backend first.");
   }

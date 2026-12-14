@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { connection } from "next/server";
 import { STATUS_LABEL, STATUSES, type EnquiryStatus } from "@/lib/enquiry";
 import { getRepository } from "@/lib/repository";
-import { assertAdminAvailable } from "@/lib/admin-guard";
+import { requireStaff } from "@/lib/admin-guard";
 
 export default function Page(props: PageProps<"/admin">) {
   return (
@@ -24,7 +24,7 @@ function DashboardSkeleton() {
 
 async function Dashboard({ searchParams }: { searchParams: PageProps<"/admin">["searchParams"] }) {
   await connection();
-  assertAdminAvailable();
+  await requireStaff();
   const sp = await searchParams;
   const status = typeof sp.status === "string" && (STATUSES as readonly string[]).includes(sp.status) ? (sp.status as EnquiryStatus) : "all";
   const repo = await getRepository();

@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { connection } from "next/server";
 import { STATUS_LABEL, STATUSES } from "@/lib/enquiry";
 import { getRepository } from "@/lib/repository";
-import { assertAdminAvailable } from "@/lib/admin-guard";
+import { requireStaff } from "@/lib/admin-guard";
 import { addNote, logCommunication, updateStatus } from "../actions";
 
 export function generateStaticParams() {
@@ -24,7 +24,7 @@ const field = "w-full rounded-xl border border-line px-3 py-2 text-sm";
 
 async function Detail({ params }: { params: PageProps<"/admin/[ref]">["params"] }) {
   await connection();
-  assertAdminAvailable();
+  await requireStaff();
   const { ref } = await params;
   const e = await (await getRepository()).get(decodeURIComponent(ref));
   if (!e) notFound();

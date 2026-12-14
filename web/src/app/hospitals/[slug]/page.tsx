@@ -25,6 +25,13 @@ export default async function Page({ params }: PageProps<"/hospitals/[slug]">) {
       {h.website && <p className="mt-2"><a className="text-teal underline" href={h.website} rel="noopener noreferrer">Official website</a></p>}
       <div className="mt-6"><Notice>Publicly listed hospital. CareShore is <strong>not</strong> affiliated with, endorsed by or a partner of {h.name}. Last checked {h.lastChecked}.</Notice></div>
 
+      {h.specialties?.length ? (
+        <div className="mt-8">
+          <h2 className="text-xs font-semibold uppercase tracking-[0.18em] text-laterite">Specialities listed by the hospital</h2>
+          <ul className="mt-3 flex flex-wrap gap-2">{h.specialties.map((s) => <li key={s} className="rounded-full border border-line bg-white px-3 py-1.5 text-sm">{s}</li>)}</ul>
+        </div>
+      ) : null}
+
       <div className="mt-10 grid gap-6 lg:grid-cols-2">
         <Card>
           <h2 className="font-serif text-2xl">International patient services</h2>

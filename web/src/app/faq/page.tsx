@@ -5,7 +5,6 @@ export const metadata: Metadata = { title: "FAQ" };
 
 const faqs = [
   ["Do you recommend hospitals or doctors?", "We share accredited hospitals that offer your treatment area, based on public information with sources. We don't rank hospitals by quality or recommend doctors. You choose, ideally with your own doctor."],
-  ["Do hospitals pay you?", "No. We take no commissions or referral fees from hospitals. You pay us only for the services you choose, quoted in writing first."],
   ["Can you tell me what treatment I need?", "No. Only qualified doctors can. Hospitals review your reports and give their own medical opinion and estimate."],
   ["Should I send you my medical reports?", "Not through this website. With your written consent, reports go directly to the hospitals you choose, or we forward them through a secure channel."],
   ["How much do your services cost?", "It depends on what you need: a pickup and stay for a week costs very differently from full-time bystander support for a month. After your free consultation we send a written quote for only the services you choose."],

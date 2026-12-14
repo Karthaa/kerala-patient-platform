@@ -14,7 +14,7 @@ export default function Page() {
         </Card>
         <Card>
           <h2 className="font-serif text-2xl">Accommodation</h2>
-          <p className="mt-3 text-sm text-muted">Hotels, serviced apartments or family homes near your hospital, chosen for access, food and comfort. We book at cost and show you any vendor commission in writing.</p>
+          <p className="mt-3 text-sm text-muted">Hotels, serviced apartments or family homes near your hospital, chosen for access, food and comfort. Every cost is itemised in your written quote.</p>
         </Card>
         <Card>
           <h2 className="font-serif text-2xl">Arrival</h2>

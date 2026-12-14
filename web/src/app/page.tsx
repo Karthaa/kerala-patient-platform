@@ -26,7 +26,7 @@ const services = [
 ];
 
 const promises = [
-  { icon: IconShield, title: "No money from hospitals", text: "You pay only for the services you choose. That keeps us on your side when you compare hospitals." },
+  { icon: IconShield, title: "On your side", text: "We compare hospitals on what matters to you: expertise, waiting time, distance and the hospital's own estimate." },
   { icon: IconHospital, title: "Doctors decide, we organise", text: "We never give medical advice. Diagnosis and treatment belong to the hospital's doctors." },
   { icon: IconReceipt, title: "Every cost in writing", text: "Hospital estimates come from hospitals. Our quote is written and agreed before you pay anything." },
 ];
@@ -65,13 +65,13 @@ export default function Home() {
               <Link href="/enquire" className="group inline-flex items-center gap-2 rounded-full bg-sun px-6 py-3.5 text-[15px] font-semibold text-deep transition-colors hover:bg-white">
                 Book a free consultation <IconArrow className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
-              <Link href="/how-it-works" className="rounded-full border border-white/25 px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-white/10">
-                See how it works
+              <Link href="/plan" className="rounded-full border border-white/25 px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-white/10">
+                Plan your trip in 1 minute
               </Link>
             </div>
             <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/70">
               <li className="flex items-center gap-2"><IconCheck className="h-4 w-4 text-sun" /> Free first consultation</li>
-              <li className="flex items-center gap-2"><IconCheck className="h-4 w-4 text-sun" /> No hospital commissions</li>
+              <li className="flex items-center gap-2"><IconCheck className="h-4 w-4 text-sun" /> One coordinator, start to finish</li>
               <li className="flex items-center gap-2"><IconCheck className="h-4 w-4 text-sun" /> Written quote before you pay</li>
             </ul>
           </div>
@@ -165,6 +165,25 @@ export default function Home() {
           </ul>
         </Container>
       </section>
+
+      {/* Planner + treatments teaser */}
+      <Container className="pt-20">
+        <div className="grid gap-6 md:grid-cols-2">
+          <Link href="/plan" className="group relative overflow-hidden rounded-3xl bg-deep p-8 text-white sm:p-10">
+            <svg aria-hidden className="pointer-events-none absolute -right-10 -top-10 h-48 w-48 opacity-30" viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="#e8a33d" /></svg>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-sun">Interactive</p>
+            <h2 className="mt-3 font-serif text-3xl tracking-tight">Build your journey plan</h2>
+            <p className="mt-3 max-w-sm text-white/75">Pick your treatment, country and the help you want, and see every step from visa to flight home.</p>
+            <span className="mt-6 inline-flex items-center gap-2 font-semibold text-sun">Start planning <IconArrow className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+          </Link>
+          <Link href="/specialities" className="group rounded-3xl border border-line/80 bg-white p-8 sm:p-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-laterite">9 treatment areas</p>
+            <h2 className="mt-3 font-serif text-3xl tracking-tight">Treatments we coordinate</h2>
+            <p className="mt-3 max-w-sm text-muted">Joint replacement, heart care, cancer care, eye surgery and more, with what we arrange around each one.</p>
+            <span className="mt-6 inline-flex items-center gap-2 font-semibold text-teal">Explore treatments <IconArrow className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+          </Link>
+        </div>
+      </Container>
 
       {/* Promises */}
       <Container className="py-20">

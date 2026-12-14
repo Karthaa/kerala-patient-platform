@@ -5,11 +5,11 @@ import { Container } from "./ui";
 
 const nav = [
   { href: "/how-it-works", label: "How it works" },
+  { href: "/plan", label: "Plan your trip" },
+  { href: "/specialities", label: "Treatments" },
   { href: "/services", label: "Services" },
   { href: "/hospitals", label: "Hospitals" },
-  { href: "/travel", label: "Travel & stay" },
   { href: "/about", label: "About" },
-  { href: "/faq", label: "FAQ" },
 ];
 
 export function SiteHeader() {
@@ -43,7 +43,7 @@ export function SiteFooter() {
         <div className="lg:col-span-2">
           <Logo tone="light" tagline />
           <p className="mt-5 max-w-sm text-white/70">
-            Independent, non-clinical coordination for international patients and families coming to Kerala for treatment. We take no money from hospitals.
+            Independent, non-clinical coordination for international patients and families coming to Kerala for treatment.
           </p>
           <Link href="/enquire" className="mt-6 inline-flex rounded-full bg-sun px-5 py-2.5 text-sm font-semibold text-deep hover:bg-white">
             Book a free consultation
@@ -54,8 +54,10 @@ export function SiteFooter() {
           <p className="mb-1 text-xs font-semibold uppercase tracking-widest text-white/50">CareShore</p>
           <Link className="text-white/80 hover:text-white" href="/how-it-works">How it works</Link>
           <Link className="text-white/80 hover:text-white" href="/services">Services</Link>
-          <Link className="text-white/80 hover:text-white" href="/specialities">Specialities</Link>
+          <Link className="text-white/80 hover:text-white" href="/specialities">Treatments</Link>
+          <Link className="text-white/80 hover:text-white" href="/plan">Journey planner</Link>
           <Link className="text-white/80 hover:text-white" href="/hospitals">Hospital directory</Link>
+          <Link className="text-white/80 hover:text-white" href="/travel">Travel and stay</Link>
           <Link className="text-white/80 hover:text-white" href="/about">About and guidelines</Link>
         </div>
         <div className="flex flex-col gap-2.5">

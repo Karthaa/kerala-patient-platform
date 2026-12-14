@@ -91,7 +91,7 @@ export default function Page() {
           <ul className="mt-3 space-y-2 text-sm text-muted">
             <li>✓ The first consultation is free.</li>
             <li>✓ You get a written quote for the services you choose before paying anything.</li>
-            <li>✓ Hospital bills are paid directly to the hospital. We take no commission from hospitals.</li>
+            <li>✓ Hospital bills are paid directly to the hospital, never through us.</li>
           </ul>
         </Card>
         <div className="mt-8"><Notice>We are preparing a small pilot. Not every service is available in every city yet; we will tell you honestly in your consultation.</Notice></div>
