@@ -15,7 +15,7 @@ describe("MemoryEnquiryRepository", () => {
     const b = await repo.create(input, new Date("2027-01-03T00:00:00Z"));
     expect(a.ref).toBe("KV-2027-0001");
     expect(b.ref).toBe("KV-2027-0002");
-    expect(a.consentVersion).toMatch(/v1$/);
+    expect(a.consentVersion).toMatch(/v2$/);
     expect("consent" in a).toBe(false);
   });
   it("audits status changes, notes and communications", async () => {

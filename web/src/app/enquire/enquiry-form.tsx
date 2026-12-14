@@ -41,8 +41,9 @@ export function EnquiryForm() {
   const val = state.status === "error" ? state.values : {};
   const a = (n: string) => ({ "aria-invalid": err[n] ? true : undefined, "aria-describedby": err[n] ? `${n}-error` : undefined });
 
+  // Remount after each failed attempt so dropdowns show the submitted values (React resets forms after an action).
   return (
-    <form action={action} className="space-y-6" noValidate>
+    <form key={state.status === "error" ? state.attempt : 0} action={action} className="space-y-6" noValidate>
       {state.status === "error" && <p role="alert" className="rounded-xl bg-red-50 p-4 text-sm text-red-800">{state.message}</p>}
       <div className="hidden" aria-hidden><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
       <div className="grid gap-6 sm:grid-cols-2">

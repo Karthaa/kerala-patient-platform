@@ -5,7 +5,7 @@ import { getRepository } from "@/lib/repository";
 
 export type EnquiryFormState =
   | { status: "idle" }
-  | { status: "error"; message: string; fieldErrors: Record<string, string[] | undefined>; values: Record<string, string> }
+  | { status: "error"; message: string; fieldErrors: Record<string, string[] | undefined>; values: Record<string, string>; attempt: number }
   | { status: "success"; ref: string };
 
 export async function submitEnquiry(_prev: EnquiryFormState, formData: FormData): Promise<EnquiryFormState> {
@@ -26,6 +26,7 @@ export async function submitEnquiry(_prev: EnquiryFormState, formData: FormData)
       message: "Please check the highlighted fields.",
       fieldErrors: parsed.error.flatten().fieldErrors,
       values: raw,
+      attempt: Date.now(),
     };
   }
   try {
@@ -33,6 +34,6 @@ export async function submitEnquiry(_prev: EnquiryFormState, formData: FormData)
     const enquiry = await repo.create(parsed.data);
     return { status: "success", ref: enquiry.ref };
   } catch {
-    return { status: "error", message: "We couldn't save your enquiry just now. Please try again in a minute.", fieldErrors: {}, values: raw };
+    return { status: "error", message: "We couldn't save your enquiry just now. Please try again in a minute.", fieldErrors: {}, values: raw, attempt: Date.now() };
   }
 }
