@@ -15,3 +15,13 @@ Date: 13 Dec 2026. **This is research, not legal advice.** Nothing here means th
 
 ## Rule we adopt now
 No public form that collects patient data until L5 is designed and reviewed. Any early test page collects only name, country, contact preference and specialty, with explicit consent, and no medical files.
+
+## Additions (14 Dec 2026)
+| # | Requirement | Finding | Status | Before launch | Professional? |
+|---|---|---|---|---|---|
+| L9 | GST on our fees | Fees to foreign patients may qualify as export of services (zero-rated) only if conditions are met, including payment in convertible foreign currency. Intermediary services were historically taxed at 18% because their place of supply was India; the GST Council recommended changing that in Sept 2025 (EY alert), but this needs an IGST Act amendment, so check whether it has been notified. GST registration is mandatory above ₹20 lakh turnover for services, or earlier for some inter-state/export cases. | Conditional | CA to confirm whether we're an "intermediary" and how to invoice | 👤 Yes |
+| L10 | NMC guidelines on referral fees (6 Oct 2026, as reported) | Bar doctors from referral/lead fees and hospitals from paying agencies per procured patient | Reported; verify the official text on nmc.org.in | We adopt "no hospital money" (BM-1), which makes this mostly moot for us | 👤 Confirm |
+| L11 | Company structure | Recommendation: start as a sole proprietorship or LLP only when the first paying customer is close. A Private Limited company is better for fundraising later. Get a Udyam (MSME) registration once registered (free). | Recommended | Decide at pilot | 👤 CA |
+| L12 | Receiving foreign payments | Use a regulated payment gateway with international cards or an inward remittance (FIRC/e-FIRA) for export evidence. Never accept cash outside books or personal UPI from foreigners. | Mandatory practice | Set up at pilot | 👤 CA |
+| L13 | Advertising | No outcome claims, no "best hospital", no unverified prices or savings; hospital logos only with permission. Consumer Protection Act 2019 (misleading ads) applies. | Mandatory | Content review checklist | No |
+| L14 | Liability | Terms must state we are a non-clinical coordinator; professional indemnity insurance is recommended once paid services start | Recommended | Before first paid customer | 👤 Lawyer |
