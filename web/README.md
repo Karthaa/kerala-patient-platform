@@ -1,4 +1,4 @@
-# CareShore web (prototype)
+# CareShore web app
 
 Next.js 16 + TypeScript + Tailwind 4. Public site, hospital directory, enquiry form and a demo coordinator dashboard.
 
