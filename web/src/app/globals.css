@@ -1,22 +1,29 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-teal: #0f5c5c;
-  --color-teal-dark: #0a4545;
-  --color-lagoon: #e6f2f0;
-  --color-laterite: #b5532a;
-  --color-ink: #14211f;
+  /* CareShore palette: see docs/08-brand-strategy/brand-guide.md */
+  --color-deep: #0b3a3a;      /* Deep Backwater: dark sections, logo tile */
+  --color-teal: #0e6b66;      /* Shore Teal: primary actions, links */
+  --color-teal-dark: #0a5450;
+  --color-lagoon: #e3efea;    /* Lagoon Mist: soft panels */
+  --color-sun: #e8a33d;       /* Turmeric Sun: highlights on dark only */
+  --color-laterite: #b5532a;  /* Laterite: small accents, eyebrows, focus */
+  --color-ink: #10201e;
   --color-muted: #4a5a57;
-  --color-sand: #f7f3ec;
-  --color-line: #dcd6cb;
+  --color-sand: #f7f2e9;      /* Monsoon Sand: page background */
+  --color-line: #ddd5c7;
   --font-sans: var(--font-inter);
   --font-serif: var(--font-fraunces);
 }
 
+html { scroll-behavior: smooth; }
 body {
   background: var(--color-sand);
   color: var(--color-ink);
+  text-rendering: optimizeLegibility;
 }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+::selection { background: var(--color-sun); color: var(--color-ink); }
 
 :focus-visible {
   outline: 3px solid var(--color-laterite);
@@ -26,3 +33,6 @@ body {
 .prose-careshore h2 { font-family: var(--font-fraunces); font-size: 1.5rem; margin-top: 2rem; margin-bottom: .5rem; }
 .prose-careshore p, .prose-careshore li { color: var(--color-muted); line-height: 1.7; }
 .prose-careshore ul { list-style: disc; padding-left: 1.25rem; margin: .5rem 0; }
+.prose-careshore ol { list-style: decimal; padding-left: 1.25rem; margin: .5rem 0; }
+.prose-careshore li { margin: .35rem 0; }
+.prose-careshore a { color: var(--color-teal); text-decoration: underline; }

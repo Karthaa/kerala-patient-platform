@@ -1,3 +1,4 @@
+import { CONTACT_EMAIL, mailto } from "@/lib/contact";
 import type { Metadata } from "next";
 import { Container, Notice, PageHeader } from "@/components/ui";
 import { EnquiryForm } from "./enquiry-form";
@@ -12,6 +13,10 @@ export default function Page() {
         <EnquiryForm />
         <aside className="space-y-4">
           <Notice><strong>Prototype:</strong> this form is for testing only and stores enquiries temporarily in memory. Please don&apos;t submit real personal details yet.</Notice>
+          <div className="rounded-2xl bg-deep p-6 text-sm text-white/80">
+            <p className="font-semibold text-white">Prefer email?</p>
+            <p className="mt-1">Write to <a href={mailto("Consultation request")} className="font-medium text-sun underline underline-offset-4">{CONTACT_EMAIL}</a> and we&apos;ll set up your free one-on-one call.</p>
+          </div>
           <div className="rounded-2xl border border-line bg-white p-6 text-sm text-muted">
             <p className="font-semibold text-ink">What happens next</p>
             <ol className="mt-2 space-y-1">

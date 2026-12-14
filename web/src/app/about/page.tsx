@@ -1,5 +1,6 @@
+import { CONTACT_EMAIL, mailto } from "@/lib/contact";
 import type { Metadata } from "next";
-import { Container, PageHeader } from "@/components/ui";
+import { Container, PageHeader, ConsultBand } from "@/components/ui";
 
 export const metadata: Metadata = { title: "About" };
 
@@ -32,7 +33,10 @@ export default function Page() {
         </ol>
         <h2>Where we are</h2>
         <p>CareShore is an early-stage project founded by Sreehari S Kartha in Kerala. It is not yet a registered business, and we have no hospital partnerships. We say so openly because trust is the whole point.</p>
+        <h2>Contact</h2>
+        <p>Email Sreehari directly at <a href={mailto()}>{CONTACT_EMAIL}</a>, or <a href="/enquire">book a free consultation</a>.</p>
       </Container>
+      <ConsultBand />
     </>
   );
 }

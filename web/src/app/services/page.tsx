@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ButtonLink, Card, Container, Notice, PageHeader } from "@/components/ui";
+import { Card, Container, Notice, PageHeader, ConsultBand } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Our services" };
 
@@ -95,8 +95,8 @@ export default function Page() {
           </ul>
         </Card>
         <div className="mt-8"><Notice>We are preparing a small pilot. Not every service is available in every city yet; we will tell you honestly in your consultation.</Notice></div>
-        <div className="mt-10"><ButtonLink href="/enquire">Request a free consultation</ButtonLink></div>
       </Container>
+      <ConsultBand />
     </>
   );
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Card, Container, Notice, PageHeader } from "@/components/ui";
+import { Card, Container, Notice, PageHeader, ConsultBand } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Travel & accommodation" };
 
@@ -26,6 +26,7 @@ export default function Page() {
         </Card>
         <div className="md:col-span-2"><Notice>Visa rules change. Always check the official portal before you travel. Information on this page was checked on 13 December 2026.</Notice></div>
       </Container>
+      <ConsultBand />
     </>
   );
 }

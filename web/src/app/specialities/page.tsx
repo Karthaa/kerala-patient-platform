@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ButtonLink, Card, Container, Notice, PageHeader } from "@/components/ui";
+import { Card, Container, Notice, PageHeader, ConsultBand } from "@/components/ui";
 import { SPECIALTIES } from "@/lib/enquiry";
 
 export const metadata: Metadata = { title: "Medical specialities" };
@@ -16,8 +16,8 @@ export default function Page() {
           ))}
         </div>
         <div className="mt-8"><Notice>We don&apos;t coordinate emergency care, organ transplants or fertility treatment at this stage. These involve special legal requirements. In an emergency, contact your nearest hospital.</Notice></div>
-        <div className="mt-10"><ButtonLink href="/enquire">Start an enquiry</ButtonLink></div>
       </Container>
+      <ConsultBand />
     </>
   );
 }

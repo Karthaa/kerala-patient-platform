@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Container, Notice, PageHeader } from "@/components/ui";
+import { Container, Notice, PageHeader, ConsultBand } from "@/components/ui";
 import { hospitals } from "@/lib/hospitals";
 import { Directory } from "./directory";
 
@@ -13,6 +13,7 @@ export default function Page() {
         <div className="mb-8"><Notice>CareShore has <strong>no partnerships</strong> with these hospitals. Listing is not an endorsement or ranking. We are still verifying accreditations on the official NABH and JCI registers.</Notice></div>
         <Directory items={hospitals} />
       </Container>
+      <ConsultBand />
     </>
   );
 }

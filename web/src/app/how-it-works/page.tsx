@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ButtonLink, Container, PageHeader } from "@/components/ui";
+import { Container, PageHeader, ConsultBand } from "@/components/ui";
 
 export const metadata: Metadata = { title: "How it works" };
 
@@ -29,8 +29,8 @@ export default function Page() {
             </li>
           ))}
         </ol>
-        <div className="mt-12"><ButtonLink href="/enquire">Request a free consultation</ButtonLink></div>
       </Container>
+      <ConsultBand />
     </>
   );
 }

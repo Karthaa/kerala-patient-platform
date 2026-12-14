@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Container, PageHeader } from "@/components/ui";
+import { Container, PageHeader, ConsultBand } from "@/components/ui";
 
 export const metadata: Metadata = { title: "FAQ" };
 
@@ -28,6 +28,7 @@ export default function Page() {
           </details>
         ))}
       </Container>
+      <ConsultBand />
     </>
   );
 }
