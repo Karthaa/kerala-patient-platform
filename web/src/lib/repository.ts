@@ -100,11 +100,11 @@ export class MemoryEnquiryRepository implements EnquiryRepository {
   /** Loads clearly fake demo records. Never call with real data. */
   async seedSynthetic() {
     const demo: Array<[EnquiryInput, EnquiryStatus, number]> = [
-      [{ name: "Demo Patient A", country: "Maldives", contactMethod: "WhatsApp", contactValue: "+960 000 0001", specialty: "Orthopaedics and joint care", message: "DEMO: Family of four needs a 3-week stay near the hospital in Kochi.", travelWindow: "February 2027", budget: "US$2,000–5,000", language: "Dhivehi", consent: "yes" }, "coordinating", 9],
-      [{ name: "Demo Patient B", country: "Oman", contactMethod: "Email", contactValue: "demo.b@example.com", specialty: "Cardiology and heart surgery", message: "DEMO: Wants written estimates from two accredited hospitals before deciding.", travelWindow: "March 2027", budget: "Prefer not to say", language: "Arabic", consent: "yes" }, "under-review", 6],
-      [{ name: "Demo Patient C", country: "Maldives", contactMethod: "Phone call", contactValue: "+960 000 0003", specialty: "Health check-up", message: "DEMO: Elderly parent, needs wheelchair-friendly transport and an interpreter.", travelWindow: "January 2027", budget: "Under US$2,000", language: "Dhivehi", consent: "yes" }, "contacted", 3],
-      [{ name: "Demo Patient D", country: "United Arab Emirates", contactMethod: "WhatsApp", contactValue: "+971 00 000 0004", specialty: "Not sure yet", message: "DEMO: Asking how the service works and what it costs.", travelWindow: "", budget: "Prefer not to say", language: "English", consent: "yes" }, "new", 1],
-      [{ name: "Demo Patient E", country: "Oman", contactMethod: "Email", contactValue: "demo.e@example.com", specialty: "Ophthalmology (eye care)", message: "DEMO: Decided to get treatment at home instead.", travelWindow: "", budget: "Prefer not to say", language: "Arabic", consent: "yes" }, "closed-lost", 14],
+      [{ name: "Demo Patient A", planStage: "A doctor has recommended a procedure or surgery", condition: "DEMO: knee replacement advised", services: ["Hospital shortlist and estimates", "Airport or seaport pickup and drop", "Accommodation near the hospital", "Bystander (companion) support"], meetingMode: "WhatsApp call", meetingTime: "Evenings", country: "Maldives", contactMethod: "WhatsApp", contactValue: "+960 000 0001", specialty: "Orthopaedics and joint care", message: "DEMO: Family of four needs a 3-week stay near the hospital in Kochi.", travelWindow: "February 2027", budget: "US$2,000–5,000", language: "Dhivehi", consent: "yes" }, "coordinating", 9],
+      [{ name: "Demo Patient B", planStage: "I have a diagnosis and need treatment", condition: "", services: ["Hospital shortlist and estimates"], meetingMode: "Video call", meetingTime: "", country: "Oman", contactMethod: "Email", contactValue: "demo.b@example.com", specialty: "Cardiology and heart surgery", message: "DEMO: Wants written estimates from two accredited hospitals before deciding.", travelWindow: "March 2027", budget: "Prefer not to say", language: "Arabic", consent: "yes" }, "under-review", 6],
+      [{ name: "Demo Patient C", planStage: "Just exploring options", condition: "", services: ["Local transport during stay", "Interpreter liaison", "Bystander (companion) support"], meetingMode: "Phone call", meetingTime: "Weekday mornings", country: "Maldives", contactMethod: "Phone call", contactValue: "+960 000 0003", specialty: "Health check-up", message: "DEMO: Elderly parent, needs wheelchair-friendly transport and an interpreter.", travelWindow: "January 2027", budget: "Under US$2,000", language: "Dhivehi", consent: "yes" }, "contacted", 3],
+      [{ name: "Demo Patient D", planStage: "Just exploring options", condition: "", services: [], meetingMode: "Video call", meetingTime: "", country: "United Arab Emirates", contactMethod: "WhatsApp", contactValue: "+971 00 000 0004", specialty: "Not sure yet", message: "DEMO: Asking how the service works and what it costs.", travelWindow: "", budget: "Prefer not to say", language: "English", consent: "yes" }, "new", 1],
+      [{ name: "Demo Patient E", planStage: "Just exploring options", condition: "", services: [], meetingMode: "Video call", meetingTime: "", country: "Oman", contactMethod: "Email", contactValue: "demo.e@example.com", specialty: "Ophthalmology (eye care)", message: "DEMO: Decided to get treatment at home instead.", travelWindow: "", budget: "Prefer not to say", language: "Arabic", consent: "yes" }, "closed-lost", 14],
     ];
     const base = Date.UTC(2026, 11, 14, 9, 0, 0);
     for (const [input, status, daysAgo] of demo) {
@@ -117,8 +117,8 @@ export class MemoryEnquiryRepository implements EnquiryRepository {
 }
 
 declare global {
-  var __theeramRepo: MemoryEnquiryRepository | undefined;
-  var __theeramSeed: Promise<void> | undefined;
+  var __keraviaRepo: MemoryEnquiryRepository | undefined;
+  var __keraviaSeed: Promise<void> | undefined;
 }
 
 /**
@@ -126,13 +126,13 @@ declare global {
  * so real patient data can never silently land in memory.
  */
 export async function getRepository(): Promise<EnquiryRepository> {
-  if (process.env.NODE_ENV === "production" && process.env.THEERAM_ALLOW_MEMORY_STORE !== "1") {
+  if (process.env.NODE_ENV === "production" && process.env.KERAVIA_ALLOW_MEMORY_STORE !== "1") {
     throw new Error("Memory store disabled in production. Configure the database backend first.");
   }
-  if (!globalThis.__theeramRepo) {
-    globalThis.__theeramRepo = new MemoryEnquiryRepository();
-    globalThis.__theeramSeed = globalThis.__theeramRepo.seedSynthetic();
+  if (!globalThis.__keraviaRepo) {
+    globalThis.__keraviaRepo = new MemoryEnquiryRepository();
+    globalThis.__keraviaSeed = globalThis.__keraviaRepo.seedSynthetic();
   }
-  await globalThis.__theeramSeed;
-  return globalThis.__theeramRepo;
+  await globalThis.__keraviaSeed;
+  return globalThis.__keraviaRepo;
 }

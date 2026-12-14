@@ -10,13 +10,16 @@ export type EnquiryFormState =
 
 export async function submitEnquiry(_prev: EnquiryFormState, formData: FormData): Promise<EnquiryFormState> {
   // Honeypot: real people never fill this hidden field.
-  if (formData.get("website")) return { status: "success", ref: "TH-0000-0000" };
+  if (formData.get("website")) return { status: "success", ref: "KV-0000-0000" };
 
   const raw = Object.fromEntries(
     [...formData.entries()].filter(([k, v]) => !k.startsWith("$ACTION") && typeof v === "string"),
   ) as Record<string, string>;
+  // Checkboxes repeat the same key, so read every selected service.
+  const services = formData.getAll("services").filter((v): v is string => typeof v === "string");
+  raw.services = services.join("|");
 
-  const parsed = enquirySchema.safeParse(raw);
+  const parsed = enquirySchema.safeParse({ ...raw, services });
   if (!parsed.success) {
     return {
       status: "error",

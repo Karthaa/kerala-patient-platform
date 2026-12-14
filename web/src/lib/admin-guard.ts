@@ -9,7 +9,7 @@ export type Role = "admin" | "coordinator" | "viewer";
 export const DEMO_ROLE: Role = "coordinator";
 
 export function assertAdminAvailable() {
-  if (process.env.NODE_ENV === "production" && process.env.THEERAM_ENABLE_DEMO_ADMIN !== "1") notFound();
+  if (process.env.NODE_ENV === "production" && process.env.KERAVIA_ENABLE_DEMO_ADMIN !== "1") notFound();
 }
 
 export function canEdit(role: Role) {

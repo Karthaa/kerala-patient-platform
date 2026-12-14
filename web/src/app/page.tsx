@@ -2,16 +2,16 @@ import Link from "next/link";
 import { ButtonLink, Card, Container } from "@/components/ui";
 
 const steps = [
-  ["Tell us what you need", "A short enquiry: your country, the treatment area, when you'd like to travel. No medical files."],
-  ["We reply within 24 hours", "A real coordinator on WhatsApp or email, in your language. We explain options and fees before you pay anything."],
+  ["Tell us your plans", "Your condition in a few words, what you're planning and the help you need. No medical files."],
+  ["Free one-on-one consultation", "A real coordinator meets you by video or phone, in your language, and explains how we'd handle your journey."],
   ["Hospitals give their own opinions", "With your consent, accredited Kerala hospitals review your case and send their own estimates. We show them side by side, unedited."],
-  ["We handle everything else", "Stay, airport pickup, local transport, SIM card, interpreter liaison and daily check-ins, until you're home and your follow-up is booked."],
+  ["We handle everything else", "Dates fixed, airport or seaport pickup, stay, meals, a bystander, local transport and daily check-ins, until you're home and your follow-up is booked."],
 ];
 
 const promises = [
-  ["We take no money from hospitals", "You pay us a fixed, published fee. That's how we stay on your side when comparing hospitals."],
+  ["We take no money from hospitals", "You pay us only for the services you choose. That's how we stay on your side when comparing hospitals."],
   ["We never give medical advice", "Diagnosis and treatment decisions belong to doctors. We organise the journey around them."],
-  ["Every cost in writing", "Hospital estimates come from hospitals. Our fees and any vendor commissions are shown before you commit."],
+  ["Every cost in writing", "Hospital estimates come from hospitals. You get our written quote before you commit to anything."],
 ];
 
 export default function Home() {
@@ -21,21 +21,22 @@ export default function Home() {
         <Container className="grid gap-10 py-20 sm:py-28 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-white/70">For international patients and families</p>
-            <h1 className="font-serif text-4xl leading-tight sm:text-6xl">Your shore in Kerala.</h1>
+            <h1 className="font-serif text-4xl leading-tight sm:text-6xl">Your way to care in Kerala.</h1>
             <p className="mt-6 max-w-xl text-lg text-white/85">
-              Coming to Kerala for treatment means a lot more than a hospital visit. Theeram is an independent coordinator that compares accredited hospitals honestly and takes care of your stay, travel and language, so your family can focus on getting well.
+              Coming to Kerala for treatment means a lot more than a hospital visit. Keravia is an independent coordinator that compares accredited hospitals honestly and takes care of your stay, travel and language, so your family can focus on getting well.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/enquire" className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-teal hover:bg-lagoon">Start a free enquiry</Link>
+              <Link href="/enquire" className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-teal hover:bg-lagoon">Request a free consultation</Link>
               <Link href="/how-it-works" className="rounded-full border border-white/60 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10">See how it works</Link>
             </div>
           </div>
           <Card className="border-white/20 bg-white/10 text-white">
             <p className="font-serif text-xl">What happens after you enquire</p>
             <ol className="mt-4 space-y-3 text-sm text-white/85">
-              <li>1. You get an enquiry number instantly.</li>
-              <li>2. A coordinator contacts you within 24 hours.</li>
-              <li>3. You decide whether you want our paid help. The first conversation is free.</li>
+              <li>1. You get a reference number instantly.</li>
+              <li>2. Free one-on-one consultation, within 24 hours.</li>
+              <li>3. A written plan and quote. You decide.</li>
+              <li>4. We fix your dates and arrange everything.</li>
             </ol>
           </Card>
         </Container>
@@ -80,14 +81,14 @@ export default function Home() {
               We focus on families from the Maldives and the Gulf, who are just a short direct flight from Kochi and Thiruvananthapuram. We support you in English, and we&apos;re building Arabic and Dhivehi support.
             </p>
             <div className="mt-6 flex gap-3">
-              <ButtonLink href="/services">Services &amp; fees</ButtonLink>
+              <ButtonLink href="/services">Our services</ButtonLink>
               <ButtonLink href="/hospitals" variant="secondary">Browse hospitals</ButtonLink>
             </div>
           </div>
           <Card>
             <p className="text-sm font-semibold uppercase tracking-widest text-laterite">Honest note</p>
             <p className="mt-3 text-muted">
-              Theeram is a new, independent service. We have no partnerships with hospitals. Our directory uses public information only, and shows where every fact came from.
+              Keravia is a new, independent service. We have no partnerships with hospitals. Our directory uses public information only, and shows where every fact came from.
             </p>
           </Card>
         </div>

@@ -5,6 +5,7 @@ import { enquirySchema } from "./enquiry";
 const input = enquirySchema.parse({
   name: "Test Person", country: "Oman", contactMethod: "Email", contactValue: "t@example.com",
   specialty: "Health check-up", message: "Looking for a health check-up.", language: "Arabic", consent: "yes",
+  planStage: "Just exploring options", meetingMode: "Video call",
 });
 
 describe("MemoryEnquiryRepository", () => {
@@ -12,8 +13,8 @@ describe("MemoryEnquiryRepository", () => {
     const repo = new MemoryEnquiryRepository();
     const a = await repo.create(input, new Date("2027-01-02T00:00:00Z"));
     const b = await repo.create(input, new Date("2027-01-03T00:00:00Z"));
-    expect(a.ref).toBe("TH-2027-0001");
-    expect(b.ref).toBe("TH-2027-0002");
+    expect(a.ref).toBe("KV-2027-0001");
+    expect(b.ref).toBe("KV-2027-0002");
     expect(a.consentVersion).toMatch(/v1$/);
     expect("consent" in a).toBe(false);
   });
@@ -38,7 +39,7 @@ describe("MemoryEnquiryRepository", () => {
     const repo = new MemoryEnquiryRepository();
     const e = await repo.create(input);
     await expect(repo.addNote(e.ref, "   ", "c")).rejects.toThrow();
-    await expect(repo.setStatus("TH-0000-0000", "new", "c")).rejects.toThrow();
+    await expect(repo.setStatus("KV-0000-0000", "new", "c")).rejects.toThrow();
   });
   it("filters by status and seeds only synthetic records", async () => {
     const repo = new MemoryEnquiryRepository();

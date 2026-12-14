@@ -2,19 +2,28 @@ import type { Metadata } from "next";
 import { Container, Notice, PageHeader } from "@/components/ui";
 import { EnquiryForm } from "./enquiry-form";
 
-export const metadata: Metadata = { title: "Contact & enquiry" };
+export const metadata: Metadata = { title: "Request a consultation" };
 
 export default function Page() {
   return (
     <>
-      <PageHeader eyebrow="Enquiry" title="Tell us what you need" intro="A free first conversation. It takes about two minutes, and we reply within 24 hours." />
+      <PageHeader eyebrow="Free consultation" title="Tell us about your plans" intro="Share what you need, and we will set up a free one-on-one consultation with a coordinator. It takes about three minutes, and we reply within 24 hours." />
       <Container className="grid gap-10 py-14 lg:grid-cols-[2fr_1fr]">
         <EnquiryForm />
         <aside className="space-y-4">
           <Notice><strong>Prototype:</strong> this form is for testing only and stores enquiries temporarily in memory. Please don&apos;t submit real personal details yet.</Notice>
           <div className="rounded-2xl border border-line bg-white p-6 text-sm text-muted">
-            <p className="font-semibold text-ink">What we don&apos;t need</p>
-            <p className="mt-2">Medical reports, scans or prescriptions. If you choose our hospital coordination service later, your documents go directly to the hospitals you choose, with your written consent.</p>
+            <p className="font-semibold text-ink">What happens next</p>
+            <ol className="mt-2 space-y-1">
+              <li>1. We reply within 24 hours.</li>
+              <li>2. Free one-on-one consultation, at a time that suits you.</li>
+              <li>3. Written plan and quote for the services you choose.</li>
+              <li>4. We fix hospital dates and arrange your travel and stay.</li>
+            </ol>
+          </div>
+          <div className="rounded-2xl border border-line bg-white p-6 text-sm text-muted">
+            <p className="font-semibold text-ink">Please don&apos;t send reports here</p>
+            <p className="mt-2">Medical reports, scans or prescriptions go directly to the hospitals you choose, through a secure channel and with your written consent.</p>
           </div>
         </aside>
       </Container>

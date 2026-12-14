@@ -7,7 +7,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Theeram | Your shore in Kerala", template: "%s | Theeram" },
+  title: { default: "Keravia | Your way to care in Kerala", template: "%s | Keravia" },
   description:
     "Independent coordination for international patients travelling to Kerala for treatment: hospital estimates, stay, transport and language support. No hospital commissions.",
 };

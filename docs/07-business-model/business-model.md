@@ -19,7 +19,25 @@ Date: 14 Dec 2026. Status: decided by Claude under founder's standing instructio
 ## Value proposition
 "An independent coordinator for your treatment journey to Kerala. We don't take money from hospitals, we don't give medical advice, and we handle everything outside the operating room."
 
-## Service tiers (prices are launch hypotheses, to be tested)
+## Pricing approach at launch (decision BM-2, 14 Dec 2026)
+The founder's decision: **don't publish prices on the website at first; focus on winning the first clients.** The public site lists every service with no prices. Each patient goes through: consultation request → free one-on-one consultation (video, WhatsApp or phone) → written plan and quote for only the services they choose → the patient accepts, then we fix hospital dates and book everything. Fees can be higher than the hypotheses below where the service is fuller (for example full-time bystander support). We revisit publishing prices once we have about 10 completed journeys and know real costs.
+
+### Service catalogue (priced per quote)
+| Service | Pricing basis (internal) |
+|---|---|
+| Free one-on-one consultation | Free |
+| Hospital shortlist and estimates; appointment and surgery date booking | Fixed coordination fee |
+| Airport or seaport pickup and drop | Per trip (vehicle cost + margin) |
+| Accommodation near the hospital | At cost + disclosed booking fee |
+| Food and meals (halal, vegetarian, doctor-advised diets) | Per day |
+| Bystander (companion) support | Per shift (day / night) or per week full-time |
+| Local transport | Per trip or per day |
+| Interpreter liaison, visa and travel guidance, SIM and money exchange help | Included in coordination |
+| Recovery stay and follow-up care | Per day / per follow-up |
+
+The bystander service needs care: companions must be non-clinical (no nursing tasks), background-checked and trained, and hospitals' own bystander rules apply. Pick a staffing partner or hire directly before offering it.
+
+## Service tiers (earlier price hypotheses, kept for the financial model; not shown publicly)
 | Tier | What's included | Price hypothesis |
 |---|---|---|
 | Free enquiry | Response within 24h, explanation of options, list of accredited hospitals for the specialty (public data), official visa guidance | Free |

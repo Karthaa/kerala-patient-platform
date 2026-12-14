@@ -8,7 +8,7 @@ import { assertAdminAvailable } from "@/lib/admin-guard";
 import { addNote, logCommunication, updateStatus } from "../actions";
 
 export function generateStaticParams() {
-  return [{ ref: "TH-2026-0001" }];
+  return [{ ref: "KV-2026-0001" }];
 }
 
 export default function Page(props: PageProps<"/admin/[ref]">) {
@@ -49,7 +49,8 @@ async function Detail({ params }: { params: PageProps<"/admin/[ref]">["params"] 
           <dl className="mt-3 grid gap-3 text-sm sm:grid-cols-2">
             {([
               ["Name", e.name], ["Country", e.country], ["Contact", `${e.contactMethod}: ${e.contactValue}`], ["Language", e.language],
-              ["Treatment area", e.specialty], ["Travel window", e.travelWindow || "—"], ["Budget", e.budget], ["Consent", `${e.consentAt.slice(0, 16).replace("T", " ")} UTC (${e.consentVersion})`],
+              ["Treatment area", e.specialty], ["Plan stage", e.planStage], ["Condition (patient's words)", e.condition || "—"],
+              ["Consultation", `${e.meetingMode}${e.meetingTime ? `, ${e.meetingTime}` : ""}`], ["Services wanted", e.services.length ? e.services.join(", ") : "—"], ["Travel window", e.travelWindow || "—"], ["Budget", e.budget], ["Consent", `${e.consentAt.slice(0, 16).replace("T", " ")} UTC (${e.consentVersion})`],
             ] as const).map(([k, v]) => <div key={k}><dt className="text-muted">{k}</dt><dd>{v}</dd></div>)}
           </dl>
           <p className="mt-4 whitespace-pre-wrap rounded-xl bg-sand p-4 text-sm">{e.message}</p>

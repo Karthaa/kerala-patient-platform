@@ -1,10 +1,14 @@
 # Brand strategy (v0.1)
 
-Working name: **Theeram** (തീരം, "shore" in Malayalam). Tagline: *"Your shore in Kerala."*
-**Not cleared yet.** Before public use we must search IP India trademarks (classes 39 and 44), MCA company names, .com/.in domains and social handles. Founder action, all free to check.
+Name: **Keravia** (say it *keh-RAH-vee-ah*). Tagline: *"Your way to care in Kerala."*
+Meaning: *Kera* (the coconut palm that gave Kerala its name) + *via* ("the way"). Short, easy to say in English, Arabic and Dhivehi, and it tells people where we are and what we do.
+
+**Why we dropped "Theeram" (14 Dec 2026):** web searches show "-theeram" is already widely used by Kerala health businesses, including Somatheeram, Manaltheeram Ayurvedic Hospital and Ayur Theeram Health Resorts. A health-sector trademark would likely be refused as confusingly similar, and patients would mix us up with Ayurveda resorts.
+
+**Clearance status:** a web search on 14 Dec 2026 found no company, app or health brand called Keravia (the closest match is Kerava, a town in Finland, which is not a conflict). That is a first check only. Before public use: search IP India trademarks (classes 39 and 44), MCA company names, keravia.com / keravia.in and the Instagram, Facebook and WhatsApp Business handles. Backups if it's taken: **Keravya**, **Kerashore**.
 
 ## Positioning
-For international patients and their families coming to Kerala for treatment, Theeram is the independent coordinator that handles everything outside the hospital. Unlike agents, we take no money from hospitals and show every fee upfront.
+For international patients and their families coming to Kerala for treatment, Keravia is the independent coordinator that handles everything outside the hospital. Unlike agents, we take no money from hospitals and give a written quote before you pay anything.
 
 ## Mission and vision
 - **Mission:** make a treatment journey to Kerala calm, honest and well-organised for every family that makes it.

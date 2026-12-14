@@ -8,10 +8,10 @@ export default function Page() {
   return (
     <>
       <PageHeader eyebrow="Legal" title="Privacy policy (draft)" />
-      <Container className="prose-theeram max-w-3xl py-16">
+      <Container className="prose-keravia max-w-3xl py-16">
         <Notice>Draft for review by a qualified Indian lawyer under the Digital Personal Data Protection Act, 2023 and Rules, 2025. Version {CONSENT_VERSION}.</Notice>
         <h2>What we collect</h2>
-        <p>Only what you type into the enquiry form: your name, country, contact details, treatment area, a short message, travel window, optional budget range and preferred language. We do not collect medical files through this website.</p>
+        <p>Only what you type into the consultation request: your name, country, contact details, treatment area, where you are in your plans, an optional short description of your condition, a short message, the services you want, your preferred meeting time and method, travel window, optional budget range and preferred language. A condition description is health information, so we use it only to prepare your consultation and never share it without your written consent. We do not collect medical files through this website.</p>
         <h2>Why</h2>
         <p>To reply to your enquiry and, if you choose our services, to coordinate your journey. We do not sell your data, use advertising trackers, or share your details with hospitals without your explicit consent.</p>
         <h2>How long</h2>

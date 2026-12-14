@@ -4,13 +4,14 @@ import { ButtonLink, Container, PageHeader } from "@/components/ui";
 export const metadata: Metadata = { title: "How it works" };
 
 const stages = [
-  ["Enquiry", "You send a short, non-medical enquiry. You get an enquiry number straight away."],
-  ["First conversation (free)", "A coordinator contacts you within 24 hours on WhatsApp, email or phone. We explain what we can and can't do, and our fees."],
+  ["Consultation request", "You tell us your condition in a few words, what you're planning and which services you need. You get a reference number straight away."],
+  ["Free one-on-one consultation", "Within 24 hours a coordinator fixes a time with you. On a video, WhatsApp or phone call we understand your plans and explain exactly how we would handle them."],
+  ["Your written plan and quote", "We send a personal plan covering hospitals, dates, travel, stay and support, with a quote for only the services you choose."],
   ["Hospital shortlist", "We share accredited hospitals that offer your treatment area, based on public, sourced information. We don't rank them by quality."],
-  ["Hospital estimates (paid)", "With your written consent, you send your reports to the hospitals you choose, or we forward them securely. The hospitals' doctors review your case."],
-  ["Your decision", "We put each hospital's own estimate side by side, unedited. You decide, ideally with your own doctor."],
-  ["Travel and stay", "We point you to the official e-Medical visa portal (the hospital provides the letter), then book your stay at cost and arrange pickup, SIM and transport."],
-  ["During treatment", "Daily check-ins, liaison with the hospital's international desk and interpreters, and help for your family."],
+  ["Hospital estimates", "With your written consent, you send your reports to the hospitals you choose, or we forward them securely. The hospitals' doctors review your case."],
+  ["Your decision and dates fixed", "We put each hospital's own estimate side by side, unedited. You decide, ideally with your own doctor, and we confirm the consultation and surgery dates with the hospital."],
+  ["Travel and stay", "We point you to the official e-Medical visa portal (the hospital provides the letter), then arrange airport or seaport pickup, your stay, meals, SIM and transport."],
+  ["During treatment", "A bystander (companion) if you want one, daily check-ins, liaison with the hospital's international desk and interpreters, and help for your family."],
   ["Going home", "Discharge logistics and help booking follow-up teleconsultations with your treating hospital."],
 ];
 
@@ -28,7 +29,7 @@ export default function Page() {
             </li>
           ))}
         </ol>
-        <div className="mt-12"><ButtonLink href="/enquire">Start a free enquiry</ButtonLink></div>
+        <div className="mt-12"><ButtonLink href="/enquire">Request a free consultation</ButtonLink></div>
       </Container>
     </>
   );
