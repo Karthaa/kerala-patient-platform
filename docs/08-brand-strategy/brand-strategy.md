@@ -1,14 +1,14 @@
 # Brand strategy (v0.1)
 
-Name: **Keravia** (say it *keh-RAH-vee-ah*). Tagline: *"Your way to care in Kerala."*
-Meaning: *Kera* (the coconut palm that gave Kerala its name) + *via* ("the way"). Short, easy to say in English, Arabic and Dhivehi, and it tells people where we are and what we do.
+Name: **CareShore**. Tagline: *"Your shore of care in Kerala."*
+Meaning: Care + shore. Kerala is a coastal state, and "shore" carries the meaning of Theeram (തീരം), the place where a long journey ends safely. The name is plain English, easy to read and say in English, Arabic and Dhivehi, and it says what we do: care for people arriving on our shore. Chosen by the founder on 14 Dec 2026.
 
 **Why we dropped "Theeram" (14 Dec 2026):** web searches show "-theeram" is already widely used by Kerala health businesses, including Somatheeram, Manaltheeram Ayurvedic Hospital and Ayur Theeram Health Resorts. A health-sector trademark would likely be refused as confusingly similar, and patients would mix us up with Ayurveda resorts.
 
-**Clearance status:** a web search on 14 Dec 2026 found no company, app or health brand called Keravia (the closest match is Kerava, a town in Finland, which is not a conflict). That is a first check only. Before public use: search IP India trademarks (classes 39 and 44), MCA company names, keravia.com / keravia.in and the Instagram, Facebook and WhatsApp Business handles. Backups if it's taken: **Keravya**, **Kerashore**.
+**Clearance status:** a web search on 14 Dec 2026 found no healthcare or medical-travel brand called CareShore. That is a first check only. Before public use: search IP India trademarks (classes 39 and 44), MCA company names, careshore.com / careshore.in and the Instagram, Facebook and WhatsApp Business handles. Names ruled out: Theeram (Somatheeram, Manaltheeram, Ayur Theeram), MediShore (UK company and US ambulance firm), CareTrip (KareTrip in Kerala), Care Connect (Aster). Backups: **CareHarbour**, **Kerala Care Bridge**.
 
 ## Positioning
-For international patients and their families coming to Kerala for treatment, Keravia is the independent coordinator that handles everything outside the hospital. Unlike agents, we take no money from hospitals and give a written quote before you pay anything.
+For international patients and their families coming to Kerala for treatment, CareShore is the independent coordinator that handles everything outside the hospital. Unlike agents, we take no money from hospitals and give a written quote before you pay anything.
 
 ## Mission and vision
 - **Mission:** make a treatment journey to Kerala calm, honest and well-organised for every family that makes it.

@@ -21,9 +21,9 @@ export default function Home() {
         <Container className="grid gap-10 py-20 sm:py-28 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-white/70">For international patients and families</p>
-            <h1 className="font-serif text-4xl leading-tight sm:text-6xl">Your way to care in Kerala.</h1>
+            <h1 className="font-serif text-4xl leading-tight sm:text-6xl">Your shore of care in Kerala.</h1>
             <p className="mt-6 max-w-xl text-lg text-white/85">
-              Coming to Kerala for treatment means a lot more than a hospital visit. Keravia is an independent coordinator that compares accredited hospitals honestly and takes care of your stay, travel and language, so your family can focus on getting well.
+              Coming to Kerala for treatment means a lot more than a hospital visit. CareShore is an independent coordinator that compares accredited hospitals honestly and takes care of your stay, travel and language, so your family can focus on getting well.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/enquire" className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-teal hover:bg-lagoon">Request a free consultation</Link>
@@ -88,7 +88,7 @@ export default function Home() {
           <Card>
             <p className="text-sm font-semibold uppercase tracking-widest text-laterite">Honest note</p>
             <p className="mt-3 text-muted">
-              Keravia is a new, independent service. We have no partnerships with hospitals. Our directory uses public information only, and shows where every fact came from.
+              CareShore is a new, independent service. We have no partnerships with hospitals. Our directory uses public information only, and shows where every fact came from.
             </p>
           </Card>
         </div>

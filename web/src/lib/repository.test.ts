@@ -13,8 +13,8 @@ describe("MemoryEnquiryRepository", () => {
     const repo = new MemoryEnquiryRepository();
     const a = await repo.create(input, new Date("2027-01-02T00:00:00Z"));
     const b = await repo.create(input, new Date("2027-01-03T00:00:00Z"));
-    expect(a.ref).toBe("KV-2027-0001");
-    expect(b.ref).toBe("KV-2027-0002");
+    expect(a.ref).toBe("CS-2027-0001");
+    expect(b.ref).toBe("CS-2027-0002");
     expect(a.consentVersion).toMatch(/v2$/);
     expect("consent" in a).toBe(false);
   });
@@ -39,7 +39,7 @@ describe("MemoryEnquiryRepository", () => {
     const repo = new MemoryEnquiryRepository();
     const e = await repo.create(input);
     await expect(repo.addNote(e.ref, "   ", "c")).rejects.toThrow();
-    await expect(repo.setStatus("KV-0000-0000", "new", "c")).rejects.toThrow();
+    await expect(repo.setStatus("CS-0000-0000", "new", "c")).rejects.toThrow();
   });
   it("filters by status and seeds only synthetic records", async () => {
     const repo = new MemoryEnquiryRepository();

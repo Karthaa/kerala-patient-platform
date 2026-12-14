@@ -10,7 +10,7 @@ export type EnquiryFormState =
 
 export async function submitEnquiry(_prev: EnquiryFormState, formData: FormData): Promise<EnquiryFormState> {
   // Honeypot: real people never fill this hidden field.
-  if (formData.get("website")) return { status: "success", ref: "KV-0000-0000" };
+  if (formData.get("website")) return { status: "success", ref: "CS-0000-0000" };
 
   const raw = Object.fromEntries(
     [...formData.entries()].filter(([k, v]) => !k.startsWith("$ACTION") && typeof v === "string"),

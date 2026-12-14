@@ -14,9 +14,9 @@ export function SiteHeader() {
     <header className="sticky top-0 z-20 border-b border-line bg-sand/90 backdrop-blur">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:rounded focus:bg-white focus:p-2">Skip to content</a>
       <Container className="flex h-16 items-center justify-between gap-6">
-        <Link href="/" className="flex items-baseline gap-2" aria-label="Keravia home">
-          <span className="font-serif text-2xl text-teal">Keravia</span>
-          <span className="hidden text-xs text-muted sm:inline">Your way to care in Kerala</span>
+        <Link href="/" className="flex items-baseline gap-2" aria-label="CareShore home">
+          <span className="font-serif text-2xl text-teal">CareShore</span>
+          <span className="hidden text-xs text-muted sm:inline">Your shore of care in Kerala</span>
         </Link>
         <nav aria-label="Main" className="hidden gap-6 text-sm lg:flex">
           {nav.map((n) => (
@@ -39,7 +39,7 @@ export function SiteFooter() {
     <footer className="mt-24 border-t border-line bg-white">
       <Container className="grid gap-8 py-12 text-sm sm:grid-cols-3">
         <div>
-          <p className="font-serif text-xl text-teal">Keravia</p>
+          <p className="font-serif text-xl text-teal">CareShore</p>
           <p className="mt-2 text-muted">Independent, non-clinical coordination for international patients coming to Kerala. We take no money from hospitals.</p>
         </div>
         <div className="flex flex-col gap-2">

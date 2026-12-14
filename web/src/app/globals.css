@@ -23,6 +23,6 @@ body {
   outline-offset: 2px;
 }
 
-.prose-keravia h2 { font-family: var(--font-fraunces); font-size: 1.5rem; margin-top: 2rem; margin-bottom: .5rem; }
-.prose-keravia p, .prose-keravia li { color: var(--color-muted); line-height: 1.7; }
-.prose-keravia ul { list-style: disc; padding-left: 1.25rem; margin: .5rem 0; }
+.prose-careshore h2 { font-family: var(--font-fraunces); font-size: 1.5rem; margin-top: 2rem; margin-bottom: .5rem; }
+.prose-careshore p, .prose-careshore li { color: var(--color-muted); line-height: 1.7; }
+.prose-careshore ul { list-style: disc; padding-left: 1.25rem; margin: .5rem 0; }

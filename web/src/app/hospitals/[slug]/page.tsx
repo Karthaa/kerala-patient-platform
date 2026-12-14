@@ -23,7 +23,7 @@ export default async function Page({ params }: PageProps<"/hospitals/[slug]">) {
       <p className="text-sm font-semibold uppercase tracking-widest text-laterite">{h.district} · {h.area}</p>
       <h1 className="mt-2 font-serif text-4xl">{h.name}</h1>
       {h.website && <p className="mt-2"><a className="text-teal underline" href={h.website} rel="noopener noreferrer">Official website</a></p>}
-      <div className="mt-6"><Notice>Publicly listed hospital. Keravia is <strong>not</strong> affiliated with, endorsed by or a partner of {h.name}. Last checked {h.lastChecked}.</Notice></div>
+      <div className="mt-6"><Notice>Publicly listed hospital. CareShore is <strong>not</strong> affiliated with, endorsed by or a partner of {h.name}. Last checked {h.lastChecked}.</Notice></div>
 
       <div className="mt-10 grid gap-6 lg:grid-cols-2">
         <Card>

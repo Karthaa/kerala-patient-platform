@@ -91,5 +91,5 @@ export const STATUS_LABEL: Record<EnquiryStatus, string> = {
 
 export function formatEnquiryRef(year: number, seq: number): string {
   if (!Number.isInteger(seq) || seq < 1 || seq > 9999) throw new RangeError("sequence out of range");
-  return `KV-${year}-${String(seq).padStart(4, "0")}`;
+  return `CS-${year}-${String(seq).padStart(4, "0")}`;
 }

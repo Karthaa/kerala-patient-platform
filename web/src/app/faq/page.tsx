@@ -13,7 +13,7 @@ const faqs = [
   ["Do you pick up from the airport or the port?", "Yes. We meet you at Kochi or Thiruvananthapuram airport, or Kochi port, and take you to your stay or the hospital."],
   ["How much will treatment cost?", "Only hospitals can tell you, after reviewing your case. We collect their written estimates for you. We don't publish prices or savings claims."],
   ["What if something goes wrong medically?", "Contact the hospital or call 112 in an emergency. Clinical care and follow-up are the hospital's responsibility. We help with communication and logistics."],
-  ["Is Keravia open now?", "We're preparing a small pilot. You can enquire, and we'll be honest about what we can do today."],
+  ["Is CareShore open now?", "We're preparing a small pilot. You can enquire, and we'll be honest about what we can do today."],
 ];
 
 export default function Page() {

@@ -117,8 +117,8 @@ export class MemoryEnquiryRepository implements EnquiryRepository {
 }
 
 declare global {
-  var __keraviaRepo: MemoryEnquiryRepository | undefined;
-  var __keraviaSeed: Promise<void> | undefined;
+  var __careshoreRepo: MemoryEnquiryRepository | undefined;
+  var __careshoreSeed: Promise<void> | undefined;
 }
 
 /**
@@ -126,13 +126,13 @@ declare global {
  * so real patient data can never silently land in memory.
  */
 export async function getRepository(): Promise<EnquiryRepository> {
-  if (process.env.NODE_ENV === "production" && process.env.KERAVIA_ALLOW_MEMORY_STORE !== "1") {
+  if (process.env.NODE_ENV === "production" && process.env.CARESHORE_ALLOW_MEMORY_STORE !== "1") {
     throw new Error("Memory store disabled in production. Configure the database backend first.");
   }
-  if (!globalThis.__keraviaRepo) {
-    globalThis.__keraviaRepo = new MemoryEnquiryRepository();
-    globalThis.__keraviaSeed = globalThis.__keraviaRepo.seedSynthetic();
+  if (!globalThis.__careshoreRepo) {
+    globalThis.__careshoreRepo = new MemoryEnquiryRepository();
+    globalThis.__careshoreSeed = globalThis.__careshoreRepo.seedSynthetic();
   }
-  await globalThis.__keraviaSeed;
-  return globalThis.__keraviaRepo;
+  await globalThis.__careshoreSeed;
+  return globalThis.__careshoreRepo;
 }

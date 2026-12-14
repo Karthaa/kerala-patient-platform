@@ -122,7 +122,7 @@ export function EnquiryForm() {
       <div>
         <label className="flex items-start gap-3 text-sm">
           <input type="checkbox" name="consent" value="yes" className="mt-1 h-4 w-4" {...a("consent")} />
-          <span>I agree that Keravia may store these details, including any condition I describe, and contact me to arrange a consultation, as described in the <Link href="/legal/privacy" className="text-teal underline">privacy policy</Link>. I understand Keravia does not give medical advice.</span>
+          <span>I agree that CareShore may store these details, including any condition I describe, and contact me to arrange a consultation, as described in the <Link href="/legal/privacy" className="text-teal underline">privacy policy</Link>. I understand CareShore does not give medical advice.</span>
         </label>
         {err.consent?.length ? <p id="consent-error" className="mt-1 text-sm text-red-700">{err.consent[0]}</p> : null}
       </div>

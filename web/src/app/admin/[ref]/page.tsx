@@ -8,7 +8,7 @@ import { assertAdminAvailable } from "@/lib/admin-guard";
 import { addNote, logCommunication, updateStatus } from "../actions";
 
 export function generateStaticParams() {
-  return [{ ref: "KV-2026-0001" }];
+  return [{ ref: "CS-2026-0001" }];
 }
 
 export default function Page(props: PageProps<"/admin/[ref]">) {

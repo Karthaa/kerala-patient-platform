@@ -60,7 +60,7 @@ describe("enquirySchema", () => {
 });
 
 describe("formatEnquiryRef", () => {
-  it("pads the sequence", () => expect(formatEnquiryRef(2026, 7)).toBe("KV-2026-0007"));
+  it("pads the sequence", () => expect(formatEnquiryRef(2026, 7)).toBe("CS-2026-0007"));
   it("rejects out-of-range sequences", () => {
     expect(() => formatEnquiryRef(2026, 0)).toThrow();
     expect(() => formatEnquiryRef(2026, 10000)).toThrow();
