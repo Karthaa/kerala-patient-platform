@@ -36,3 +36,30 @@ body {
 .prose-careshore ol { list-style: decimal; padding-left: 1.25rem; margin: .5rem 0; }
 .prose-careshore li { margin: .35rem 0; }
 .prose-careshore a { color: var(--color-teal); text-decoration: underline; }
+
+/* Motion: gentle, purposeful, and off for people who ask for reduced motion. */
+@keyframes cs-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes cs-reveal { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+@keyframes cs-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes cs-sun { 0%, 100% { transform: scale(1); opacity: .16; } 50% { transform: scale(1.04); opacity: .2; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: cs-rise .8s cubic-bezier(.2,.7,.2,1) both; }
+  .rise-1 { animation-delay: .08s; }
+  .rise-2 { animation-delay: .18s; }
+  .rise-3 { animation-delay: .28s; }
+  .rise-4 { animation-delay: .4s; }
+  .float { animation: cs-float 7s ease-in-out infinite; }
+  .sun-breathe { animation: cs-sun 9s ease-in-out infinite; transform-origin: center; }
+  @supports (animation-timeline: view()) {
+    .reveal { animation: cs-reveal linear both; animation-timeline: view(); animation-range: entry 0% cover 22%; }
+  }
+}
+
+/* Cards that respond to the pointer */
+.lift { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.lift:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -14px rgba(11, 58, 58, .28); border-color: color-mix(in srgb, var(--color-teal) 35%, transparent); }
+
+/* Underline that grows from the left, for text links */
+.link-grow { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .3s ease; }
+.link-grow:hover, .link-grow[aria-current="page"] { background-size: 100% 1.5px; }

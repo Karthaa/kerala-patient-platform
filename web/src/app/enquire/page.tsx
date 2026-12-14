@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CONTACT_EMAIL, mailto } from "@/lib/contact";
 import type { Metadata } from "next";
 import { Suspense } from "react";
@@ -15,7 +16,7 @@ export default function Page() {
           <EnquiryForm />
         </Suspense>
         <aside className="space-y-4">
-          <Notice><strong>Prototype:</strong> CareShore is preparing to launch. Please don&apos;t submit real medical details yet. To talk to us now, email us.</Notice>
+          <Notice><strong>Your privacy:</strong> Only our coordinators can see what you send. Keep the condition description short and leave out reports or ID numbers. See our <Link href="/legal/privacy" className="underline underline-offset-4">privacy policy</Link>.</Notice>
           <div className="rounded-2xl bg-deep p-6 text-sm text-white/80">
             <p className="font-semibold text-white">Prefer email?</p>
             <p className="mt-1">Write to <a href={mailto("Consultation request")} className="font-medium text-sun underline underline-offset-4">{CONTACT_EMAIL}</a> and we&apos;ll set up your free one-on-one call.</p>

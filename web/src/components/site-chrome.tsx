@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CONTACT_EMAIL, mailto } from "@/lib/contact";
 import { Logo } from "./logo";
+import { NavLinks } from "./nav-links";
 import { Container } from "./ui";
 
 const nav = [
@@ -19,18 +20,14 @@ export function SiteHeader() {
       <Container className="flex h-[68px] items-center justify-between gap-6">
         <Link href="/" aria-label="CareShore home" className="shrink-0"><Logo /></Link>
         <nav aria-label="Main" className="hidden items-center gap-7 text-[15px] lg:flex">
-          {nav.map((n) => (
-            <Link key={n.href} href={n.href} className="text-ink/80 transition-colors hover:text-teal">{n.label}</Link>
-          ))}
+          <NavLinks items={nav} />
         </nav>
-        <Link href="/enquire" className="rounded-full bg-teal px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-teal-dark">
+        <Link href="/enquire" className="rounded-full bg-teal px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-px hover:bg-teal-dark hover:shadow-md">
           Free consultation
         </Link>
       </Container>
-      <nav aria-label="Main mobile" className="flex gap-5 overflow-x-auto border-t border-line/80 px-5 py-2.5 text-sm lg:hidden">
-        {nav.map((n) => (
-          <Link key={n.href} href={n.href} className="whitespace-nowrap text-ink/80">{n.label}</Link>
-        ))}
+      <nav aria-label="Main mobile" className="flex gap-1.5 overflow-x-auto border-t border-line/80 px-3 py-2 text-sm lg:hidden">
+        <NavLinks items={nav} mobile />
       </nav>
     </header>
   );
@@ -69,7 +66,7 @@ export function SiteFooter() {
         </div>
       </Container>
       <Container className="border-t border-white/10 py-6 text-xs leading-relaxed text-white/55">
-        Prototype. CareShore is not yet a registered business and is not yet accepting real patient enquiries. We do not provide medical advice, diagnosis or treatment. In a medical emergency, contact your local emergency services.
+        CareShore is a new, independent coordination service in its launch phase and is not yet a registered company. We do not provide medical advice, diagnosis or treatment, and we have no partnerships with hospitals. In a medical emergency, contact your local emergency services.
       </Container>
     </footer>
   );
