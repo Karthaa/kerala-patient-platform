@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Container } from "@/components/ui";
 import { hospitals, DISTRICTS } from "@/lib/hospitals";
+import { FaqList } from "@/components/faq-list";
+import { faqs } from "@/lib/faqs";
 import {
   IconArrow, IconBed, IconCalendar, IconCar, IconChat, IconCheck, IconCompanion, IconDocument,
   IconHeart, IconHospital, IconLanguage, IconMeal, IconPerson, IconPlane, IconReceipt, IconShield,
@@ -223,6 +225,18 @@ export default function Home() {
               </li>
             ))}
           </ul>
+        </div>
+      </Container>
+
+      {/* FAQ */}
+      <Container className="pb-24">
+        <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr]">
+          <div className="reveal">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-laterite">Questions</p>
+            <h2 className="mt-3 font-serif text-3xl tracking-tight sm:text-4xl">What families ask first</h2>
+            <p className="mt-4 leading-relaxed text-muted">Still unsure? Ask us anything on your free call, or <Link href="/faq" className="font-semibold text-teal underline-offset-4 hover:underline">read all questions</Link>.</p>
+          </div>
+          <div className="reveal"><FaqList items={faqs.filter((f) => f.home)} /></div>
         </div>
       </Container>
 

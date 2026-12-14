@@ -14,7 +14,7 @@ export default function Page() {
         <h2>What we collect</h2>
         <p>Only what you type into the consultation request: your name, country, contact details, treatment area, where you are in your plans, an optional short description of your condition, a short message, the services you want, your preferred meeting time and method, travel window, optional budget range and preferred language. A condition description is health information, so we use it only to prepare your consultation and never share it without your written consent. We do not collect medical files through this website.</p>
         <h2>Why</h2>
-        <p>To reply to your enquiry and, if you choose our services, to coordinate your journey. We do not sell your data, use advertising trackers, or share your details with hospitals without your explicit consent.</p>
+        <p>To reply to your enquiry and, if you choose our services, to coordinate your journey. We do not sell your data, use advertising trackers, or share your details with hospitals without your explicit consent. To understand which pages help visitors, we use Vercel Web Analytics, which counts visits without cookies and without identifying you.</p>
         <h2>Where it is kept</h2>
         <p>Your request is stored in a secured database run by our provider Supabase, on servers in Tokyo, Japan. Public access to it is blocked, the connection is encrypted, and only CareShore staff can open it with a password-protected login. Our website is hosted by Vercel.</p>
         <h2>How long</h2>

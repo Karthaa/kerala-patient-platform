@@ -55,7 +55,7 @@ export const enquirySchema = z
     specialty: z.enum(SPECIALTIES, { message: "Choose a treatment area." }),
     planStage: z.enum(PLAN_STAGES, { message: "Tell us where you are in your plans." }),
     condition: z.string().trim().max(500, "Please keep this under 500 characters.").optional().default(""),
-    message: trimmed(10, 1000, "Tell us briefly what you need help with (at least 10 characters)."),
+    message: z.string().trim().max(1000, "Please keep this under 1000 characters.").optional().default(""),
     services: z.array(z.enum(SERVICES)).max(SERVICES.length).optional().default([]),
     meetingMode: z.enum(MEETING_MODES, { message: "Choose how you'd like to meet." }),
     meetingTime: z.string().trim().max(80, "Please keep this under 80 characters.").optional().default(""),

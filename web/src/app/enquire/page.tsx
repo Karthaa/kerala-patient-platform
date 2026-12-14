@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Request a consultation" };
 export default function Page() {
   return (
     <>
-      <PageHeader eyebrow="Free consultation" title="Tell us about your plans" intro="Share what you need, and we will set up a free one-on-one consultation with a coordinator. It takes about three minutes, and we reply within 24 hours." />
+      <PageHeader eyebrow="Free consultation" title="Tell us about your plans" intro="Share what you need, and we will set up a free one-on-one consultation with a coordinator. It takes about two minutes, and we reply within 24 hours." />
       <Container className="grid gap-10 py-14 lg:grid-cols-[2fr_1fr]">
         <Suspense fallback={<div className="h-96 animate-pulse rounded-3xl bg-white" />}>
           <EnquiryForm />
